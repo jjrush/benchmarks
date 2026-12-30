@@ -1,0 +1,61 @@
+omitted_blocks	omitted_cases	clusters	time_difference	lane	arm	control	contrast	assigned	reached	delivery_ok	systematic_veto	complete_accounts	strict_accounts	timely	control_timely	net_timely	loo_min_timely	verified	control_verified	net_verified	loo_min_verified	stable_counts	efficacy	savings	saved_20pct	loo_min_savings	loo_undefined	decode_ok	seconds_ok	elapsed_ok	clock_disagreement	economy	economy_with_stage	economy_strict	comparison_numeric	comparison_numeric_with_stage	comparison_numeric_strict	arm_numeric	arm_numeric_with_stage	arm_numeric_strict
+32,38,18	d55,d77,d87	34	-150.71000000000004	Glimmer	B	A	B-A	37	37	1	manual review required	1	1	33	28	5	4	32	20	12	11	1	1	0.4864825256338143	1	0.45798380326876936	0	1	1	1	0	1	1	1	1	1	1	1	1	1
+32,38,18	d55,d77,d87	34	-110.66000000000008	Glimmer	C	A	C-A	37	37	1	manual review required	1	1	33	28	5	4	26	20	6	5	1	1	0.34155777063359793	1	0.2959366638398405	0	1	1	1	0	1	1	1	1	1	1	0	0	0
+32,38,18	d55,d77,d87	34	40.049999999999955	Glimmer	C	B	C-B	37	37	1	manual review required	1	1	33	33	0	-1	26	32	-6	-7	0	0	-0.2822197144879855	0	-0.3704814162771785	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+32,38,18	d55,d77,d87	34	-116.66000000000008	Glimmer	D	A	D-A	37	36	1	manual review required	1	1	32	28	4	3	30	20	10	9	1	1	0.446718035949462	1	0.41415018401163767	0	1	1	1	0	1	1	1	1	1	1	0	0	0
+32,38,18	d55,d77,d87	34	34.049999999999955	Glimmer	D	B	D-B	37	36	1	manual review required	1	1	32	33	-1	-2	30	32	-2	-3	0	0	-0.07743551421192041	0	-0.13195116306636337	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+32,38,18	d55,d77,d87	34	-6.0	Glimmer	D	C	D-C	37	36	1	manual review required	1	1	32	33	-1	-2	30	26	4	3	0	0	0.1597106938554905	0	0.11965691405888575	0	1	1	1	0	0	0	0	0	0	0	0	0	0
+32,38,18	d55,d77,d87	34	-134.60000000000014	Glimmer	E	A	E-A	37	37	1	manual review required	1	1	32	28	4	3	31	20	11	10	1	1	0.4789793213387144	1	0.4430980870538513	0	1	1	1	0	1	1	1	1	1	1	0	0	0
+32,38,18	d55,d77,d87	34	-17.940000000000055	Glimmer	E	D	E-D	37	37	1	manual review required	1	1	32	32	0	-1	31	30	1	0	0	0	0.058308940983851656	0	0.013014073197239354	0	1	1	1	0	0	0	0	0	0	0	0	0	0
+32,38,18	d55,d77,d87	34	16.1099999999999	Glimmer	E	B	E-B	37	37	1	manual review required	1	1	32	33	-1	-2	31	32	-1	-2	0	0	-0.014611390399831673	0	-0.07229025103188942	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+32,38,18	d55,d77,d87	34	-23.940000000000055	Glimmer	E	C	E-C	37	37	1	manual review required	1	1	32	33	-1	-1	31	26	5	4	0	0	0.20870707341683237	1	0.16799546356050868	0	1	1	1	0	0	0	0	0	0	0	0	0	0
+32,38,18	d55,d77,d87	34	-165.36000000000013	Glimmer	F	A	F-A	37	3	0	manual review required	1	1	33	28	5	4	26	20	6	5	1	1	0.33022670983757735	1	0.28264247704335915	0	1	1	1	0	1	1	1	0	0	0	0	0	0
+32,38,18	d55,d77,d87	34	-14.650000000000091	Glimmer	F	B	F-B	37	3	0	manual review required	1	1	33	33	0	-1	26	32	-6	-6	0	0	-0.30428529426208384	0	-0.350193368552489	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+32,38,18	d55,d77,d87	34	-62.75	Glimmer	G	A	G-A	37	16	0	manual review required	1	1	33	28	5	4	26	20	6	5	1	1	0.24858948206897163	1	0.20106971296512136	0	1	1	1	0	1	1	1	0	0	0	0	0	0
+32,38,18	d55,d77,d87	34	53.91000000000008	Glimmer	G	D	G-D	37	16	0	manual review required	1	1	33	32	1	0	26	30	-4	-5	0	0	-0.3580968958937416	0	-0.42765682704035074	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+32,38,18	d55,d77,d87	34	102.61000000000013	Glimmer	G	F	G-F	37	16	0	manual review required	1	1	33	33	0	-1	26	26	0	-1	0	0	-0.12188785215488121	0	-0.17892279002305161	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+12,14,16,4	d62,d70,d75,d77	33	585.25	Qwen 4	B	A	B-A	36	36	1	manual review required	0	0	26	27	-1	-2	9	10	-1	-2	0	0						0	0	0				0	0	0	0	0	0
+12,14,16,4	d62,d70,d75,d77	33	356.22000000000025	Qwen 4	C	A	C-A	36	36	1	manual review required	0	0	28	27	1	0	15	10	5	4	1	0						1	1	0									
+12,14,16,4	d62,d70,d75,d77	33	-229.02999999999975	Qwen 4	C	B	C-B	36	36	1	manual review required	0	0	28	26	2	1	15	9	6	5	1	1						1	1	0				1	1	1			
+12,14,16,4	d62,d70,d75,d77	33	428.6199999999999	Qwen 4	D	A	D-A	36	29	0	manual review required	0	0	28	27	1	0	14	10	4	3	1	0						1	1	0				0	0	0	0	0	0
+12,14,16,4	d62,d70,d75,d77	33	-156.6300000000001	Qwen 4	D	B	D-B	36	29	0	manual review required	0	0	28	26	2	1	14	9	5	4	1	1						1	1	0				0	0	0	0	0	0
+12,14,16,4	d62,d70,d75,d77	33	72.39999999999964	Qwen 4	D	C	D-C	36	29	0	manual review required	0	0	28	28	0	-1	14	15	-1	-2	0	0						0	0	0				0	0	0	0	0	0
+12,14,16,4	d62,d70,d75,d77	33	100.35000000000036	Qwen 4	E	A	E-A	36	35	1	manual review required	0	0	28	27	1	0	20	10	10	9	1	0						1	1	0							0	0	0
+12,14,16,4	d62,d70,d75,d77	33	-328.2699999999995	Qwen 4	E	D	E-D	36	35	1	manual review required	0	0	28	28	0	-1	20	14	6	5	0	0						1	1	0				0	0	0	0	0	0
+12,14,16,4	d62,d70,d75,d77	33	-484.89999999999964	Qwen 4	E	B	E-B	36	35	1	manual review required	0	0	28	26	2	1	20	9	11	10	1	1						1	1	0				1	1	1	0	0	0
+12,14,16,4	d62,d70,d75,d77	33	-255.8699999999999	Qwen 4	E	C	E-C	36	35	1	manual review required	0	0	28	28	0	-1	20	15	5	4	0	0						1	1	0				0	0	0	0	0	0
+12,14,16,4	d62,d70,d75,d77	33	118.61000000000058	Qwen 4	F	A	F-A	36	2	0	manual review required	0	0	31	27	4	3	17	10	7	5	1	1						1	1	0				0	0	0	0	0	0
+12,14,16,4	d62,d70,d75,d77	33	-466.6399999999994	Qwen 4	F	B	F-B	36	2	0	manual review required	0	0	31	26	5	4	17	9	8	7	1	1						1	1	0				0	0	0	0	0	0
+12,14,16,4	d62,d70,d75,d77	33	95.61000000000058	Qwen 4	G	A	G-A	36	7	0	manual review required	0	0	29	27	2	1	11	10	1	0	1	0						1	1	0				0	0	0	0	0	0
+12,14,16,4	d62,d70,d75,d77	33	-333.0099999999993	Qwen 4	G	D	G-D	36	7	0	manual review required	0	0	29	28	1	0	11	14	-3	-4	0	0						0	0	0				0	0	0	0	0	0
+12,14,16,4	d62,d70,d75,d77	33	-23.0	Qwen 4	G	F	G-F	36	7	0	manual review required	0	0	29	31	-2	-3	11	17	-6	-7	0	0						0	0	0				0	0	0	0	0	0
+12,14,16,6	d66,d70,d75,d77	33	439.87000000000035	Qwen 4	B	A	B-A	36	36	1	manual review required	0	0	27	28	-1	-2	9	10	-1	-2	0	0						0	0	0				0	0	0	0	0	0
+12,14,16,6	d66,d70,d75,d77	33	225.13999999999987	Qwen 4	C	A	C-A	36	36	1	manual review required	0	0	29	28	1	0	15	10	5	4	1	0						1	1	0									
+12,14,16,6	d66,d70,d75,d77	33	-214.73000000000047	Qwen 4	C	B	C-B	36	36	1	manual review required	0	0	29	27	2	1	15	9	6	5	1	1						1	1	0				1	1	1			
+12,14,16,6	d66,d70,d75,d77	33	310.5800000000004	Qwen 4	D	A	D-A	36	29	0	manual review required	0	0	29	28	1	0	15	10	5	4	1	0						1	1	0				0	0	0	0	0	0
+12,14,16,6	d66,d70,d75,d77	33	-129.28999999999996	Qwen 4	D	B	D-B	36	29	0	manual review required	0	0	29	27	2	1	15	9	6	5	1	1						1	1	0				0	0	0	0	0	0
+12,14,16,6	d66,d70,d75,d77	33	85.44000000000051	Qwen 4	D	C	D-C	36	29	0	manual review required	0	0	29	29	0	-1	15	15	0	-1	0	0						0	0	0				0	0	0	0	0	0
+12,14,16,6	d66,d70,d75,d77	33	-25.169999999999618	Qwen 4	E	A	E-A	36	35	1	manual review required	0	0	29	28	1	0	21	10	11	10	1	0						1	1	0							0	0	0
+12,14,16,6	d66,d70,d75,d77	33	-335.75	Qwen 4	E	D	E-D	36	35	1	manual review required	0	0	29	29	0	-1	21	15	6	5	0	0						1	1	0				0	0	0	0	0	0
+12,14,16,6	d66,d70,d75,d77	33	-465.03999999999996	Qwen 4	E	B	E-B	36	35	1	manual review required	0	0	29	27	2	1	21	9	12	11	1	1						1	1	0				1	1	1	0	0	0
+12,14,16,6	d66,d70,d75,d77	33	-250.3099999999995	Qwen 4	E	C	E-C	36	35	1	manual review required	0	0	29	29	0	-1	21	15	6	5	0	0						1	1	0				0	0	0	0	0	0
+12,14,16,6	d66,d70,d75,d77	33	69.69000000000005	Qwen 4	F	A	F-A	36	2	0	manual review required	0	0	32	28	4	3	18	10	8	6	1	1						1	1	0				0	0	0	0	0	0
+12,14,16,6	d66,d70,d75,d77	33	-370.1800000000003	Qwen 4	F	B	F-B	36	2	0	manual review required	0	0	32	27	5	4	18	9	9	8	1	1						1	1	0				0	0	0	0	0	0
+12,14,16,6	d66,d70,d75,d77	33	-20.609999999999673	Qwen 4	G	A	G-A	36	7	0	manual review required	0	0	30	28	2	1	12	10	2	1	1	1						1	1	0				0	0	0	0	0	0
+12,14,16,6	d66,d70,d75,d77	33	-331.19000000000005	Qwen 4	G	D	G-D	36	7	0	manual review required	0	0	30	29	1	0	12	15	-3	-4	0	0						0	0	0				0	0	0	0	0	0
+12,14,16,6	d66,d70,d75,d77	33	-90.29999999999973	Qwen 4	G	F	G-F	36	7	0	manual review required	0	0	30	32	-2	-3	12	18	-6	-7	0	0						0	0	0				0	0	0	0	0	0
+12,14,16,4,6	d62,d66,d70,d75,d77	32	501.5500000000002	Qwen 4	B	A	B-A	35	35	1	manual review required	0	0	26	27	-1	-2	9	10	-1	-2	0	0						0	0	0				0	0	0	0	0	0
+12,14,16,4,6	d62,d66,d70,d75,d77	32	273.0	Qwen 4	C	A	C-A	35	35	1	manual review required	0	0	28	27	1	0	15	10	5	4	1	0						1	1	0									
+12,14,16,4,6	d62,d66,d70,d75,d77	32	-228.55000000000018	Qwen 4	C	B	C-B	35	35	1	manual review required	0	0	28	26	2	1	15	9	6	5	1	1						1	1	0				1	1	1			
+12,14,16,4,6	d62,d66,d70,d75,d77	32	345.35000000000036	Qwen 4	D	A	D-A	35	28	0	manual review required	0	0	28	27	1	0	14	10	4	3	1	0						1	1	0				0	0	0	0	0	0
+12,14,16,4,6	d62,d66,d70,d75,d77	32	-156.19999999999982	Qwen 4	D	B	D-B	35	28	0	manual review required	0	0	28	26	2	1	14	9	5	4	1	1						1	1	0				0	0	0	0	0	0
+12,14,16,4,6	d62,d66,d70,d75,d77	32	72.35000000000036	Qwen 4	D	C	D-C	35	28	0	manual review required	0	0	28	28	0	-1	14	15	-1	-2	0	0						0	0	0				0	0	0	0	0	0
+12,14,16,4,6	d62,d66,d70,d75,d77	32	17.0300000000002	Qwen 4	E	A	E-A	35	34	1	manual review required	0	0	28	27	1	0	20	10	10	9	1	0						1	1	0							0	0	0
+12,14,16,4,6	d62,d66,d70,d75,d77	32	-328.32000000000016	Qwen 4	E	D	E-D	35	34	1	manual review required	0	0	28	28	0	-1	20	14	6	5	0	0						1	1	0				0	0	0	0	0	0
+12,14,16,4,6	d62,d66,d70,d75,d77	32	-484.52	Qwen 4	E	B	E-B	35	34	1	manual review required	0	0	28	26	2	1	20	9	11	10	1	1						1	1	0				1	1	1	0	0	0
+12,14,16,4,6	d62,d66,d70,d75,d77	32	-255.9699999999998	Qwen 4	E	C	E-C	35	34	1	manual review required	0	0	28	28	0	-1	20	15	5	4	0	0						1	1	0				0	0	0	0	0	0
+12,14,16,4,6	d62,d66,d70,d75,d77	32	35.210000000000036	Qwen 4	F	A	F-A	35	2	0	manual review required	0	0	31	27	4	3	17	10	7	5	1	1						1	1	0				0	0	0	0	0	0
+12,14,16,4,6	d62,d66,d70,d75,d77	32	-466.34000000000015	Qwen 4	F	B	F-B	35	2	0	manual review required	0	0	31	26	5	4	17	9	8	7	1	1						1	1	0				0	0	0	0	0	0
+12,14,16,4,6	d62,d66,d70,d75,d77	32	12.290000000000418	Qwen 4	G	A	G-A	35	7	0	manual review required	0	0	29	27	2	1	11	10	1	0	1	0						1	1	0				0	0	0	0	0	0
+12,14,16,4,6	d62,d66,d70,d75,d77	32	-333.05999999999995	Qwen 4	G	D	G-D	35	7	0	manual review required	0	0	29	28	1	0	11	14	-3	-4	0	0						0	0	0				0	0	0	0	0	0
+12,14,16,4,6	d62,d66,d70,d75,d77	32	-22.919999999999618	Qwen 4	G	F	G-F	35	7	0	manual review required	0	0	29	31	-2	-3	11	17	-6	-7	0	0						0	0	0				0	0	0	0	0	0

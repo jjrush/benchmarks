@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+type: dataset
+message: "Cite the study, repository revision, task source, model variant, metric and sample. LICENSING.md gives the terms for software, research data and third-party material."
+title: "Coding agent experiments"
+authors:
+  - name: "Benchmark maintainers"
+repository-code: "https://github.com/jjrush/benchmarks"
+abstract: "Results of coding agent experiments on adapted benchmarks, reconstructed changes and private tasks. Includes paired analyses, saved submissions, redacted final reports and an offline catalog."
+keywords:
+  - coding agents
+  - Go
+  - program repair
+  - reproducibility

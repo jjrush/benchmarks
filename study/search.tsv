@@ -1,0 +1,161 @@
+id	lane	arm	case	repeated	launched	raw_search	page_early	probe_early	reached	strict_request	root_request	mixed_request	root_reach	mixed_reach
+R384	Glimmer	F	d01	0	0	0	0	0	0				0	0
+R523	Glimmer	F	d02	0	0	0	0	0	0				0	0
+R389	Glimmer	F	d03	0	0	0	0	0	0				0	0
+R002	Glimmer	F	d04	0	0	0	0	0	0				0	0
+R382	Glimmer	F	d05	0	0	0	0	0	0				0	0
+R103	Glimmer	F	d08	0	0	0	0	0	0				0	0
+R381	Glimmer	F	d09	0	1	0	0	0	0			2	0	1
+R044	Glimmer	F	d10	0	0	0	0	0	0				0	0
+R003	Glimmer	F	d13	0	0	0	0	0	0				0	0
+R251	Glimmer	F	d17	0	1	0	0	0	0				0	0
+R279	Glimmer	F	d19	0	0	0	0	0	0				0	0
+R240	Glimmer	F	d24	0	0	0	0	0	0				0	0
+R238	Glimmer	F	d27	0	1	1	0	1	1	3	3	3	1	1
+R088	Glimmer	F	d29	0	1	0	0	0	0			3	0	1
+R483	Glimmer	F	d32	0	0	0	0	0	0				0	0
+R464	Glimmer	F	d34	0	1	0	0	0	0				0	0
+R267	Glimmer	F	d36	0	0	0	0	0	0				0	0
+R090	Glimmer	F	d37	0	0	0	0	0	0				0	0
+R199	Glimmer	F	d47	0	0	0	0	0	0				0	0
+R399	Glimmer	F	d50	0	0	0	0	0	0				0	0
+R054	Glimmer	F	d51	0	1	0	0	0	0			3	0	1
+R314	Glimmer	F	d53	0	0	0	0	0	0				0	0
+R332	Glimmer	F	d55	0	0	0	0	0	0				0	0
+R043	Glimmer	F	d59	0	1	1	0	1	1	3	3	3	1	1
+R440	Glimmer	F	d62	0	0	0	0	0	0				0	0
+R448	Glimmer	F	d65	0	0	0	0	0	0				0	0
+R010	Glimmer	F	d66	0	0	0	0	0	0				0	0
+R492	Glimmer	F	d67	0	0	0	0	0	0				0	0
+R451	Glimmer	F	d70	0	0	0	0	0	0				0	0
+R403	Glimmer	F	d71	0	0	0	0	0	0				0	0
+R370	Glimmer	F	d72	0	1	0	0	0	0			2	0	1
+R037	Glimmer	F	d74	0	0	0	0	0	0				0	0
+R254	Glimmer	F	d75	0	1	1	0	1	1	3	3	3	1	1
+R133	Glimmer	F	d76	0	0	0	0	0	0				0	0
+R020	Glimmer	F	d77	1	0	0	0	0	0				0	0
+R405	Glimmer	F	d83	0	0	0	0	0	0				0	0
+R207	Glimmer	F	d87	1	0	0	0	0	0				0	0
+R035	Glimmer	F	d91	0	0	0	0	0	0				0	0
+R509	Glimmer	F	d93	0	0	0	0	0	0				0	0
+R383	Glimmer	F	d96	0	0	0	0	0	0				0	0
+R061	Glimmer	G	d01	0	1	1	1	1	1	3	3	3	1	1
+R286	Glimmer	G	d02	0	1	1	1	1	1	5	5	5	1	1
+R142	Glimmer	G	d03	0	1	1	1	1	1	4	4	4	1	1
+R490	Glimmer	G	d04	0	1	0	1	1	1	3	3	3	1	1
+R041	Glimmer	G	d05	0	0	0	1	0	0				0	0
+R250	Glimmer	G	d08	0	0	0	1	0	0				0	0
+R009	Glimmer	G	d09	0	1	0	1	0	0			2	0	1
+R513	Glimmer	G	d10	0	1	0	1	0	0			3	0	1
+R478	Glimmer	G	d13	0	1	0	1	0	0			3	0	1
+R159	Glimmer	G	d17	0	1	1	1	1	1	3	3	3	1	1
+R374	Glimmer	G	d19	0	1	0	1	0	0			3	0	1
+R414	Glimmer	G	d24	0	1	0	1	0	0			3	0	1
+R350	Glimmer	G	d27	0	1	1	1	1	1	3	3	3	1	1
+R321	Glimmer	G	d29	0	1	1	0	1	0	4	4	4	0	0
+R504	Glimmer	G	d32	0	1	1	1	1	1	3	3	3	1	1
+R317	Glimmer	G	d34	0	1	0	1	0	0			4	0	1
+R085	Glimmer	G	d36	0	1	0	1	0	0			3	0	1
+R204	Glimmer	G	d37	0	1	0	1	0	0			2	0	1
+R531	Glimmer	G	d47	0	1	1	1	1	1	4	4	4	1	1
+R128	Glimmer	G	d50	0	1	1	1	1	1	5	5	5	1	1
+R410	Glimmer	G	d51	0	1	1	1	1	1	3	3	3	1	1
+R182	Glimmer	G	d53	0	1	1	1	1	1	3	3	3	1	1
+R089	Glimmer	G	d55	0	1	1	1	1	1	3	3	3	1	1
+R449	Glimmer	G	d59	0	1	0	1	1	1	3	3	3	1	1
+R307	Glimmer	G	d62	0	1	0	1	0	0			3	0	1
+R348	Glimmer	G	d65	0	1	0	1	0	0				0	0
+R413	Glimmer	G	d66	0	1	1	1	1	1	3	3	3	1	1
+R022	Glimmer	G	d67	0	1	0	0	0	0			5	0	0
+R344	Glimmer	G	d70	0	1	1	1	1	1	3	3	3	1	1
+R349	Glimmer	G	d71	0	1	0	1	0	0			3	0	1
+R364	Glimmer	G	d72	0	1	0	1	0	0			3	0	1
+R192	Glimmer	G	d74	0	1	0	1	0	0			3	0	1
+R152	Glimmer	G	d75	0	1	1	0	1	0	5	5	5	0	0
+R057	Glimmer	G	d76	0	1	0	1	0	0			3	0	1
+R229	Glimmer	G	d77	1	1	1	1	1	1	3	3	3	1	1
+R431	Glimmer	G	d83	0	1	0	1	0	0			3	0	1
+R068	Glimmer	G	d87	1	1	1	1	1	1	3	3	3	1	1
+R244	Glimmer	G	d91	0	1	1	1	1	1	3	3	3	1	1
+R136	Glimmer	G	d93	0	1	0	1	0	0			3	0	1
+R169	Glimmer	G	d96	0	1	1	1	1	1	3	3	3	1	1
+R074	Qwen 4	F	d01	0	0	0	0	0	0				0	0
+R112	Qwen 4	F	d02	0	0	0	0	0	0				0	0
+R430	Qwen 4	F	d03	0	1	1	0	1	1	5	5	5	1	1
+R228	Qwen 4	F	d04	0	0	0	0	0	0				0	0
+R392	Qwen 4	F	d05	0	0	0	0	0	0				0	0
+R341	Qwen 4	F	d08	0	1	0	0	0	0			2	0	1
+R491	Qwen 4	F	d09	0	0	0	0	0	0				0	0
+R019	Qwen 4	F	d10	0	0	0	0	0	0				0	0
+R012	Qwen 4	F	d13	0	0	0	0	0	0				0	0
+R308	Qwen 4	F	d17	0	0	0	0	0	0				0	0
+R423	Qwen 4	F	d19	0	0	0	0	0	0				0	0
+R190	Qwen 4	F	d24	0	0	0	0	0	0				0	0
+R331	Qwen 4	F	d27	0	0	0	0	0	0				0	0
+R097	Qwen 4	F	d29	0	0	0	0	0	0				0	0
+R045	Qwen 4	F	d32	0	0	0	0	0	0				0	0
+R560	Qwen 4	F	d34	0	1	1	0	1	1	11	11	11	1	1
+R488	Qwen 4	F	d36	0	0	0	0	0	0				0	0
+R323	Qwen 4	F	d37	0	0	0	0	0	0				0	0
+R313	Qwen 4	F	d47	0	1	1	0	0	0		5	3	1	1
+R320	Qwen 4	F	d50	0	0	0	0	0	0				0	0
+R101	Qwen 4	F	d51	0	0	0	0	0	0				0	0
+R396	Qwen 4	F	d53	0	0	0	0	0	0				0	0
+R130	Qwen 4	F	d55	0	0	0	0	0	0				0	0
+R375	Qwen 4	F	d59	0	0	0	0	0	0				0	0
+R416	Qwen 4	F	d62	0	0	0	0	0	0				0	0
+R367	Qwen 4	F	d65	0	0	0	0	0	0				0	0
+R517	Qwen 4	F	d66	0	0	0	0	0	0				0	0
+R099	Qwen 4	F	d67	0	0	0	0	0	0				0	0
+R073	Qwen 4	F	d70	1	0	0	0	0	0				0	0
+R227	Qwen 4	F	d71	0	0	0	0	0	0				0	0
+R291	Qwen 4	F	d72	0	0	0	0	0	0				0	0
+R242	Qwen 4	F	d74	0	0	0	0	0	0				0	0
+R355	Qwen 4	F	d75	1	0	0	0	0	0				0	0
+R277	Qwen 4	F	d76	0	0	0	0	0	0				0	0
+R212	Qwen 4	F	d77	1	0	0	0	0	0				0	0
+R259	Qwen 4	F	d83	0	1	1	0	0	0		7	7	1	1
+R062	Qwen 4	F	d87	0	0	0	0	0	0				0	0
+R256	Qwen 4	F	d91	0	0	0	0	0	0				0	0
+R234	Qwen 4	F	d93	0	0	0	0	0	0				0	0
+R075	Qwen 4	F	d96	0	0	0	0	0	0				0	0
+R518	Qwen 4	G	d01	0	1	1	1	0	0		6	6	1	1
+R093	Qwen 4	G	d02	0	1	1	1	1	1	5	5	5	1	1
+R127	Qwen 4	G	d03	0	0	0	1	0	0				0	0
+R096	Qwen 4	G	d04	0	1	1	1	1	1	5	5	5	1	1
+R155	Qwen 4	G	d05	0	1	1	0	0	0		5	5	0	0
+R181	Qwen 4	G	d08	0	1	1	1	0	0		3	3	1	1
+R040	Qwen 4	G	d09	0	0	0	0	0	0				0	0
+R526	Qwen 4	G	d10	0	1	1	1	0	0		11	11	1	1
+R264	Qwen 4	G	d13	0	1	1	1	0	0		4	4	1	1
+R283	Qwen 4	G	d17	0	1	1	0	1	0	7	7	7	0	0
+R476	Qwen 4	G	d19	0	1	1	1	0	0		6	6	1	1
+R427	Qwen 4	G	d24	0	0	0	1	0	0				0	0
+R029	Qwen 4	G	d27	0	1	0	1	0	0			4	0	1
+R269	Qwen 4	G	d29	0	1	1	0	1	0	4	4	4	0	0
+R122	Qwen 4	G	d32	0	1	1	1	1	1	4	4	4	1	1
+R138	Qwen 4	G	d34	0	1	1	1	0	0		9	9	1	1
+R298	Qwen 4	G	d36	0	1	1	1	1	1	3	3	3	1	1
+R446	Qwen 4	G	d37	0	0	0	1	0	0				0	0
+R260	Qwen 4	G	d47	0	1	1	1	0	0		4	4	1	1
+R118	Qwen 4	G	d50	0	0	0	0	0	0				0	0
+R379	Qwen 4	G	d51	0	1	0	1	0	0			6	0	1
+R287	Qwen 4	G	d53	0	1	1	1	0	0		5	5	1	1
+R296	Qwen 4	G	d55	0	1	0	1	0	0			7	0	1
+R053	Qwen 4	G	d59	0	1	1	1	1	1	3	3	3	1	1
+R363	Qwen 4	G	d62	0	0	0	0	0	0				0	0
+R273	Qwen 4	G	d65	0	1	1	1	0	0		5	5	1	1
+R014	Qwen 4	G	d66	0	1	1	0	0	0		4	4	0	0
+R522	Qwen 4	G	d67	0	1	0	1	0	0			5	0	1
+R039	Qwen 4	G	d70	1	0	0	1	0	0				0	0
+R463	Qwen 4	G	d71	0	1	1	0	0	0		10	10	0	0
+R541	Qwen 4	G	d72	0	0	0	0	0	0				0	0
+R378	Qwen 4	G	d74	0	1	1	1	0	0		9	9	1	1
+R487	Qwen 4	G	d75	1	0	0	0	0	0				0	0
+R339	Qwen 4	G	d76	0	1	0	0	0	0			10	0	0
+R120	Qwen 4	G	d77	1	0	0	0	0	0				0	0
+R132	Qwen 4	G	d83	0	0	0	0	0	0				0	0
+R058	Qwen 4	G	d87	0	1	1	1	1	1	2	2	2	1	1
+R434	Qwen 4	G	d91	0	1	0	1	0	0			4	0	1
+R454	Qwen 4	G	d93	0	1	1	1	0	0		5	5	1	1
+R180	Qwen 4	G	d96	0	1	1	1	1	1	4	4	4	1	1

@@ -1,0 +1,81 @@
+id	lane	case	repeated	readback	timeout	timely	verified	same_first_batch	reads_blocked_first	all_blocked	first_read_receipt	first_change_boundary
+R528	Glimmer	d01	0	1	0	1	1	0	0	0	3	6
+R104	Glimmer	d02	0	1	0	1	1	0	0	0	3	7
+R519	Glimmer	d03	0	1	0	1	1	0	0	0	3	8
+R248	Glimmer	d04	0	1	0	1	1	0	0	0	3	7
+R461	Glimmer	d05	0	1	0	1	1	0	0	0	3	12
+R486	Glimmer	d08	0	1	0	0	0	0	0	0	3	7
+R515	Glimmer	d09	0	1	0	1	1	0	0	0	3	5
+R165	Glimmer	d10	0	1	0	0	0	0	0	0	3	8
+R005	Glimmer	d13	0	1	0	1	1	0	0	0	3	7
+R055	Glimmer	d17	0	1	0	1	1	0	0	0	3	5
+R051	Glimmer	d19	0	1	0	0	0	0	0	0	3	7
+R261	Glimmer	d24	0	1	0	1	1	0	0	0	3	8
+R540	Glimmer	d27	0	1	0	1	1	0	0	0	3	6
+R398	Glimmer	d29	0	1	0	1	1	0	0	0	3	8
+R195	Glimmer	d32	0	1	0	1	1	0	0	0	3	5
+R184	Glimmer	d34	0	1	0	1	1	0	0	0	3	6
+R284	Glimmer	d36	0	1	0	1	1	0	0	0	3	6
+R472	Glimmer	d37	0	1	0	1	1	0	0	0	3	6
+R198	Glimmer	d47	0	1	0	1	1	0	0	0	3	6
+R017	Glimmer	d50	0	1	0	1	1	0	0	0	3	7
+R385	Glimmer	d51	0	1	0	1	1	0	0	0	3	7
+R191	Glimmer	d53	0	1	0	1	1	0	0	0	3	8
+R558	Glimmer	d55	0	1	0	1	1	0	0	0	3	6
+R501	Glimmer	d59	0	1	0	1	1	0	0	0	3	6
+R087	Glimmer	d62	0	1	0	1	1	0	0	0	3	11
+R485	Glimmer	d65	0	1	0	1	1	0	0	0	3	7
+R123	Glimmer	d66	0	1	0	1	1	0	0	0	3	6
+R177	Glimmer	d67	0	1	0	1	0	0	0	0	3	7
+R335	Glimmer	d70	0	1	0	1	1	0	0	0	3	7
+R293	Glimmer	d71	0	1	0	0	0	0	0	0	3	8
+R048	Glimmer	d72	0	1	0	1	1	0	0	0	3	8
+R072	Glimmer	d74	0	1	0	1	1	0	0	0	3	8
+R417	Glimmer	d75	0	1	0	1	1	0	0	0	3	9
+R300	Glimmer	d76	0	1	0	1	1	0	0	0	3	10
+R266	Glimmer	d77	1	1	0	1	1	0	0	0	3	7
+R186	Glimmer	d83	0	1	0	0	0	0	0	0	3	7
+R247	Glimmer	d87	1	1	0	1	1	0	0	0	3	9
+R498	Glimmer	d91	0	1	0	1	1	0	0	0	3	5
+R067	Glimmer	d93	0	1	0	1	1	0	0	0	3	7
+R325	Glimmer	d96	0	1	0	1	1	0	0	0	3	5
+R489	Qwen 4	d01	0	1	0	1	1	1	1	5	7	17
+R006	Qwen 4	d02	0	1	1	0	0	1	1	4	6	36
+R512	Qwen 4	d03	0	1	0	1	1	1	1	4	5	16
+R211	Qwen 4	d04	0	1	0	1	1	0	0	0	3	19
+R546	Qwen 4	d05	0	1	0	1	1	0	0	0	3	14
+R554	Qwen 4	d08	0	1	1	0	0	0	0	0	3	15
+R471	Qwen 4	d09	0	1	0	1	0	0	0	0	3	6
+R508	Qwen 4	d10	0	1	0	1	0	0	0	0	3	14
+R387	Qwen 4	d13	0	1	1	0	0	0	0	0	3	12
+R406	Qwen 4	d17	0	1	0	1	1	0	0	0	3	12
+R368	Qwen 4	d19	0	1	0	0	0	1	1	4	6	31
+R263	Qwen 4	d24	0	1	1	0	0	1	1	5	6	13
+R324	Qwen 4	d27	0	1	0	1	1	0	0	0	3	8
+R134	Qwen 4	d29	0	1	0	1	0	0	0	0	3	9
+R407	Qwen 4	d32	0	1	0	1	0	1	1	8	9	17
+R013	Qwen 4	d34	0	1	0	1	1	0	0	0	3	8
+R223	Qwen 4	d36	0	1	0	1	1	0	0	0	3	9
+R091	Qwen 4	d37	0	1	0	1	1	0	0	0	3	7
+R358	Qwen 4	d47	0	1	0	1	1	0	0	0	3	6
+R201	Qwen 4	d50	0	1	0	1	1	0	0	0	3	10
+R318	Qwen 4	d51	0	1	0	1	1	0	0	0	3	8
+R095	Qwen 4	d53	0	1	0	1	1	1	1	2	4	9
+R164	Qwen 4	d55	0	1	0	1	1	0	0	0	3	9
+R197	Qwen 4	d59	0	1	0	1	1	0	0	0	3	7
+R453	Qwen 4	d62	0	1	0	1	1	1	1	4	5	13
+R189	Qwen 4	d65	0	1	0	1	1	0	0	0	3	9
+R327	Qwen 4	d66	0	1	1	0	0	0	0	0	3	9
+R076	Qwen 4	d67	0	1	0	1	1	1	1	11	12	25
+R288	Qwen 4	d70	1	1	0	1	0	0	0	0	3	10
+R171	Qwen 4	d71	0	1	1	0	0	0	0	0	3	14
+R511	Qwen 4	d72	0	0	0	1	0	1	1	10	10	8
+R299	Qwen 4	d74	0	1	0	1	0	0	0	0	3	14
+R016	Qwen 4	d75	1	1	1	0	0	0	0	0	3	15
+R239	Qwen 4	d76	0	1	0	1	0	0	0	0	3	14
+R170	Qwen 4	d77	1	1	0	1	1	0	0	0	3	11
+R032	Qwen 4	d83	0	1	0	0	0	1	1	5	6	14
+R080	Qwen 4	d87	0	1	0	1	1	0	0	0	3	9
+R371	Qwen 4	d91	0	1	0	1	1	0	0	0	3	7
+R018	Qwen 4	d93	0	1	0	1	1	0	0	0	3	11
+R373	Qwen 4	d96	0	1	0	1	0	0	0	0	3	8

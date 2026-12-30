@@ -1,0 +1,29 @@
+panel	lane	arm	n	timely	reviewed	verified	lower	alternate	upper
+unrepeated	Glimmer	A	38	29	3	21	21	21	21
+unrepeated	Glimmer	B	38	34	0	32	32	32	32
+unrepeated	Glimmer	C	38	34	0	27	27	27	27
+unrepeated	Glimmer	D	38	33	0	31	31	31	31
+unrepeated	Glimmer	E	38	33	1	32	32	32	32
+unrepeated	Glimmer	F	38	33	1	26	26	26	26
+unrepeated	Glimmer	G	38	34	0	27	27	27	27
+unrepeated	Qwen 4	A	37	28	2	10	9	9	10
+unrepeated	Qwen 4	B	37	27	1	9	9	9	9
+unrepeated	Qwen 4	C	37	29	2	15	14	14	15
+unrepeated	Qwen 4	D	37	29	4	15	14	15	16
+unrepeated	Qwen 4	E	37	29	13	21	16	16	21
+unrepeated	Qwen 4	F	37	32	3	18	17	17	18
+unrepeated	Qwen 4	G	37	30	6	12	10	10	12
+amended	Glimmer	A	40	31	3	23	23	23	23
+amended	Glimmer	B	40	35	0	32	32	32	32
+amended	Glimmer	C	40	36	0	28	28	28	28
+amended	Glimmer	D	40	35	0	33	33	33	33
+amended	Glimmer	E	40	35	1	34	34	34	34
+amended	Glimmer	F	40	34	2	27	27	27	27
+amended	Glimmer	G	40	36	0	29	29	29	29
+amended	Qwen 4	A	40	28	2	10	9	9	10
+amended	Qwen 4	B	40	29	1	11	11	11	11
+amended	Qwen 4	C	40	30	3	16	15	15	16
+amended	Qwen 4	D	40	31	4	17	16	17	18
+amended	Qwen 4	E	40	31	13	22	17	17	22
+amended	Qwen 4	F	40	33	3	19	18	18	19
+amended	Qwen 4	G	40	30	6	12	10	10	12

@@ -1,0 +1,61 @@
+lane	contrast	feature	metric	n	excluded	rho	tied_items_x	tied_items_y	undefined
+Glimmer	D-C	go_sources	timely	39	0	-0.11031518262106194	18	38	
+Glimmer	D-C	packages	timely	39	0	-0.006608322597201113	32	38	
+Glimmer	D-C	first_page_bytes	timely	39	0	-0.13494722241228835	0	38	
+Glimmer	D-C	go_sources	verified	39	0	-0.19219113152928	18	39	
+Glimmer	D-C	packages	verified	39	0	0.02059470218898647	32	39	
+Glimmer	D-C	first_page_bytes	verified	39	0	-0.19197703429873028	0	39	
+Glimmer	D-C	go_sources	seconds	39	0	-0.04407744150454282	18	0	
+Glimmer	D-C	packages	seconds	39	0	-0.10238298309490551	32	0	
+Glimmer	D-C	first_page_bytes	seconds	39	0	-0.05991902834008097	0	0	
+Glimmer	D-C	go_sources	elapsed_s	39	0	-0.04407744150454282	18	0	
+Glimmer	D-C	packages	elapsed_s	39	0	-0.10238298309490551	32	0	
+Glimmer	D-C	first_page_bytes	elapsed_s	39	0	-0.05991902834008097	0	0	
+Glimmer	D-C	go_sources	input_tokens	39	0	0.0888641751712277	18	0	
+Glimmer	D-C	packages	input_tokens	39	0	0.03623095624432044	32	0	
+Glimmer	D-C	first_page_bytes	input_tokens	39	0	0.08340080971659919	0	0	
+Glimmer	G-F	go_sources	timely	39	0	-0.06469777111970829	18	38	
+Glimmer	G-F	packages	timely	39	0	-0.17754360044480325	32	38	
+Glimmer	G-F	first_page_bytes	timely	39	0	-0.023221437622893776	0	38	
+Glimmer	G-F	go_sources	verified	39	0	0.05577211020250514	18	39	
+Glimmer	G-F	packages	verified	39	0	0.055437502075068645	32	39	
+Glimmer	G-F	first_page_bytes	verified	39	0	0.09220962396006002	0	39	
+Glimmer	G-F	go_sources	seconds	39	0	0.19981773482059412	18	0	
+Glimmer	G-F	packages	seconds	39	0	0.23204095572205224	32	0	
+Glimmer	G-F	first_page_bytes	seconds	39	0	0.23502024291497975	0	0	
+Glimmer	G-F	go_sources	elapsed_s	39	0	0.20984915254231765	18	0	
+Glimmer	G-F	packages	elapsed_s	39	0	0.24058983303812786	32	0	
+Glimmer	G-F	first_page_bytes	elapsed_s	39	0	0.24817813765182187	0	0	
+Glimmer	G-F	go_sources	input_tokens	38	1	0.3917404136095545	16	0	
+Glimmer	G-F	packages	input_tokens	38	1	0.3123257699234355	31	0	
+Glimmer	G-F	first_page_bytes	input_tokens	38	1	0.42138089506510557	0	0	
+Qwen 4	D-C	go_sources	timely	39	0	0.14828087706356102	18	39	
+Qwen 4	D-C	packages	timely	39	0	0.11388912461552124	32	39	
+Qwen 4	D-C	first_page_bytes	timely	39	0	0.07550996216370998	0	39	
+Qwen 4	D-C	go_sources	verified	39	0	-0.0071218134787860024	18	39	
+Qwen 4	D-C	packages	verified	39	0	-0.10014316399599596	32	39	
+Qwen 4	D-C	first_page_bytes	verified	39	0	-0.028455519661223606	0	39	
+Qwen 4	D-C	go_sources	seconds	39	0	-0.40107435176410194	18	2	
+Qwen 4	D-C	packages	seconds	39	0	-0.27943012574050863	32	2	
+Qwen 4	D-C	first_page_bytes	seconds	39	0	-0.32815425923902625	0	2	
+Qwen 4	D-C	go_sources	elapsed_s	39	0	-0.4040938775175098	18	0	
+Qwen 4	D-C	packages	elapsed_s	39	0	-0.2810952279404861	32	0	
+Qwen 4	D-C	first_page_bytes	elapsed_s	39	0	-0.3309716599190283	0	0	
+Qwen 4	D-C	go_sources	input_tokens	31	8	-0.2469983865731691	13	0	
+Qwen 4	D-C	packages	input_tokens	31	8	-0.15595483663507437	25	0	
+Qwen 4	D-C	first_page_bytes	input_tokens	31	8	-0.21774193548387097	0	0	
+Qwen 4	G-F	go_sources	timely	39	0	0.13196058645224923	18	38	
+Qwen 4	G-F	packages	timely	39	0	-0.05131428907781021	32	38	
+Qwen 4	G-F	first_page_bytes	timely	39	0	0.13818181235589008	0	38	
+Qwen 4	G-F	go_sources	verified	39	0	0.008223561858190807	18	39	
+Qwen 4	G-F	packages	verified	39	0	0.04047237788341237	32	39	
+Qwen 4	G-F	first_page_bytes	verified	39	0	0.001642880193633814	0	39	
+Qwen 4	G-F	go_sources	seconds	39	0	0.19059693671274722	18	0	
+Qwen 4	G-F	packages	seconds	39	0	0.26939140780538257	32	0	
+Qwen 4	G-F	first_page_bytes	seconds	39	0	0.21194331983805667	0	0	
+Qwen 4	G-F	go_sources	elapsed_s	39	0	0.18725313080550604	18	0	
+Qwen 4	G-F	packages	elapsed_s	39	0	0.2681701396173718	32	0	
+Qwen 4	G-F	first_page_bytes	elapsed_s	39	0	0.20789473684210527	0	0	
+Qwen 4	G-F	go_sources	input_tokens	33	6	0.04048178686723482	14	0	
+Qwen 4	G-F	packages	input_tokens	33	6	0.257978524864573	27	0	
+Qwen 4	G-F	first_page_bytes	input_tokens	33	6	0.053475935828877004	0	0	

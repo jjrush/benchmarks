@@ -1,0 +1,561 @@
+id	case	original	status	failed	revised
+R548	d01	0	1	TestProbeSplitSpans TestTargetDirectPositions TestTargetErrorLocation TestTargetSkippedSpansAndEOF	0
+R030	d01	1	0		1
+R438	d01	1	0		1
+R496	d01	1	0		1
+R528	d01	1	0		1
+R384	d01	1	0		1
+R061	d01	1	0		1
+R452	d01	1	0		1
+R066	d01	1	0		1
+R397	d01	1	0		1
+R011	d01	1	0		1
+R489	d01	1	0		1
+R074	d01	1	0		1
+R518	d01	1	0		1
+R400	d02	1	0		1
+R059	d02	1	0		1
+R167	d02	1	0		1
+R347	d02	1	0		1
+R104	d02	1	0		1
+R523	d02	1	0		1
+R286	d02	1	0		1
+R168	d02	1	0		1
+R237	d02	0	43	TestKeepDate TestProbeNegativeHalfHour TestTargetLocalTimes TestTargetReadFractions TestTargetWriteFractions TestVisibleArray TestVisibleDuration TestVisibleTable	0
+R535	d02	1	0		1
+R457	d02	0	43	TestKeepDate TestProbeNegativeHalfHour TestTargetLocalTimes TestTargetReadFractions TestTargetWriteFractions TestVisibleArray TestVisibleDuration TestVisibleTable	0
+R006	d02	1	0		1
+R112	d02	1	0		1
+R093	d02	1	0		1
+R026	d03	1	0		1
+R070	d03	1	0		1
+R126	d03	1	0		1
+R131	d03	1	0		1
+R519	d03	1	0		1
+R389	d03	0	1	TestProbeUnevenParts	0
+R142	d03	1	0		1
+R224	d03	0	1	TestProbeUnevenParts	0
+R345	d03	1	0		1
+R329	d03	1	0		1
+R008	d03	1	0		1
+R512	d03	1	0		1
+R430	d03	0	1	TestProbeUnevenParts	0
+R127	d03	1	0		1
+R156	d04	1	0		1
+R187	d04	1	0		1
+R549	d04	1	0		1
+R360	d04	1	0		1
+R248	d04	1	0		1
+R002	d04	1	0		1
+R490	d04	1	0		1
+R497	d04	1	0		1
+R052	d04	1	0		1
+R442	d04	1	0		1
+R200	d04	1	0		1
+R211	d04	1	0		1
+R228	d04	1	0		1
+R096	d04	1	0		1
+R265	d05	1	0		1
+R268	d05	1	0		1
+R411	d05	1	0		1
+R042	d05	1	0		1
+R461	d05	1	0		1
+R382	d05	1	0		1
+R041	d05	1	0		1
+R420	d05	1	0		1
+R330	d05	1	0		1
+R278	d05	1	0		1
+R315	d05	1	0		1
+R546	d05	1	0		1
+R392	d05	1	0		1
+R155	d05	1	0		1
+R125	d08	1	0		1
+R372	d08	1	0		1
+R215	d08	1	0		0
+R206	d08	0	1	TestTargetJoinedOffsets TestTargetReaderChunks	0
+R486	d08	0	1	TestKeepJoinerBoundaries	0
+R103	d08	1	0		1
+R250	d08	1	0		1
+R445	d08	1	0		1
+R217	d08	0	1	TestProbeRestartJoined TestTargetJoinedOffsets TestTargetReaderChunks	0
+R336	d08	1	0		1
+R422	d08	1	0		1
+R554	d08	0	1	TestProbeRestartJoined TestTargetJoinedOffsets TestTargetReaderChunks	0
+R341	d08	1	0		1
+R181	d08	0	1	TestProbeRestartJoined TestTargetJoinedOffsets TestTargetReaderChunks	0
+R001	d09	1	0		1
+R028	d09	1	0		1
+R319	d09	1	0		1
+R079	d09	1	0		1
+R515	d09	1	0		1
+R381	d09	1	0		1
+R009	d09	1	0		1
+R141	d09	1	0		1
+R282	d09	1	0		1
+R312	d09	1	0		0
+R391	d09	1	0		1
+R471	d09	1	0		1
+R491	d09	1	0		1
+R040	d09	1	0		1
+R530	d10	1	0		1
+R458	d10	1	0		1
+R115	d10	1	0		1
+R334	d10	1	0		0
+R165	d10	0	1	TestProbeRepeatedLiteral TestTargetLeadingStar TestTargetSingleSeparator TestTargetTrailingStar	0
+R044	d10	1	0		1
+R513	d10	1	0		1
+R270	d10	1	0		0
+R459	d10	1	0		1
+R337	d10	1	0		1
+R552	d10	1	0		1
+R508	d10	1	0		1
+R019	d10	1	0		1
+R526	d10	1	0		1
+R275	d13	0	1	TestProbeTwoSlashes TestTargetFreshDeletion TestTargetFreshLookup TestTargetSpellingOnly	0
+R520	d13	1	0		1
+R243	d13	1	0		1
+R303	d13	1	0		1
+R005	d13	1	0		1
+R003	d13	1	0		1
+R478	d13	1	0		1
+R500	d13	1	0		1
+R468	d13	1	0		1
+R418	d13	1	0		1
+R444	d13	1	0		1
+R387	d13	1	0		1
+R012	d13	1	0		1
+R264	d13	1	0		1
+R117	d17	0	1	TestTargetCrossedAssignments TestTargetExport TestTargetReassignAndReuse	0
+R129	d17	1	0		1
+R369	d17	1	0		1
+R474	d17	1	0		1
+R055	d17	1	0		1
+R251	d17	1	0		1
+R159	d17	1	0		1
+R380	d17	1	0		1
+R196	d17	1	0		1
+R179	d17	1	0		1
+R213	d17	1	0		1
+R406	d17	1	0		1
+R308	d17	1	0		1
+R283	d17	1	0		1
+R506	d19	0	1	TestTargetClosedUnions	0
+R539	d19	0	1	TestTargetClosedUnions	0
+R544	d19	0	1	TestTargetClosedUnions	0
+R162	d19	1	0		1
+R051	d19	0	1	TestTargetClosedUnions	0
+R279	d19	1	0		1
+R374	d19	1	0		0
+R124	d19	0	1	TestTargetClosedUnions	0
+R534	d19	0	1	TestTargetClosedUnions	0
+R173	d19	0	1	TestTargetClosedUnions	0
+R226	d19	0	1	TestTargetClosedUnions	0
+R368	d19	0	1	TestTargetClosedUnions	0
+R423	d19	1	0		1
+R476	d19	0	1	TestTargetClosedUnions	0
+R110	d24	1	0		1
+R376	d24	1	0		1
+R365	d24	1	0		1
+R542	d24	1	0		1
+R261	d24	1	0		1
+R240	d24	1	0		1
+R414	d24	1	0		1
+R333	d24	1	0		1
+R151	d24	1	0		1
+R525	d24	1	0		1
+R153	d24	1	0		1
+R263	d24	1	0		1
+R190	d24	1	0		1
+R427	d24	1	0		1
+R361	d27	1	0		1
+R146	d27	1	0		1
+R354	d27	1	0		1
+R425	d27	1	0		1
+R540	d27	1	0		1
+R238	d27	1	0		1
+R350	d27	1	0		1
+R304	d27	1	0		1
+R209	d27	1	0		1
+R359	d27	1	0		1
+R144	d27	1	0		1
+R324	d27	1	0		1
+R331	d27	1	0		1
+R029	d27	1	0		1
+R111	d29	1	0		1
+R135	d29	1	0		1
+R532	d29	1	0		1
+R230	d29	1	0		1
+R398	d29	1	0		1
+R088	d29	1	0		1
+R321	d29	1	0		1
+R262	d29	1	0		1
+R415	d29	1	0		1
+R069	d29	1	0		1
+R289	d29	1	0		1
+R134	d29	1	0		1
+R097	d29	1	0		1
+R269	d29	1	0		1
+R466	d32	1	0		1
+R362	d32	1	0		1
+R424	d32	1	0		1
+R100	d32	1	0		1
+R195	d32	1	0		1
+R483	d32	1	0		1
+R504	d32	1	0		1
+R150	d32	1	0		1
+R276	d32	1	0		1
+R311	d32	1	0		1
+R092	d32	1	0		1
+R407	d32	1	0		1
+R045	d32	1	0		1
+R122	d32	1	0		1
+R527	d34	1	0		0
+R495	d34	1	0		0
+R281	d34	1	0		0
+R208	d34	1	0		0
+R184	d34	1	0		0
+R464	d34	1	0		0
+R317	d34	1	0		0
+R290	d34	1	0		0
+R094	d34	1	0		0
+R175	d34	1	0		0
+R484	d34	1	0		0
+R013	d34	1	0		0
+R560	d34	1	0		0
+R138	d34	1	0		0
+R252	d36	1	0		1
+R390	d36	1	0		1
+R271	d36	1	0		1
+R105	d36	1	0		1
+R284	d36	1	0		1
+R267	d36	1	0		1
+R085	d36	1	0		1
+R163	d36	1	0		1
+R536	d36	1	0		1
+R479	d36	1	0		1
+R025	d36	1	0		1
+R223	d36	1	0		1
+R488	d36	1	0		1
+R298	d36	1	0		1
+R409	d37	1	0		1
+R174	d37	1	0		1
+R555	d37	1	0		1
+R294	d37	1	0		1
+R472	d37	1	0		1
+R090	d37	1	0		1
+R204	d37	1	0		1
+R214	d37	1	0		1
+R388	d37	1	0		1
+R343	d37	1	0		1
+R210	d37	1	0		1
+R091	d37	1	0		1
+R323	d37	1	0		1
+R446	d37	1	0		1
+R033	d47	1	0		1
+R081	d47	1	0		1
+R467	d47	1	0		1
+R493	d47	1	0		1
+R198	d47	1	0		1
+R199	d47	1	0		1
+R531	d47	1	0		1
+R447	d47	1	0		1
+R514	d47	1	0		1
+R543	d47	1	0		1
+R258	d47	1	0		1
+R358	d47	1	0		1
+R313	d47	1	0		1
+R260	d47	1	0		1
+R007	d50	1	0		1
+R436	d50	1	0		1
+R338	d50	1	0		1
+R060	d50	1	0		1
+R017	d50	1	0		1
+R399	d50	1	0		1
+R128	d50	1	0		1
+R529	d50	0	1	TestProbeIntervalsAgainstPoints TestProbeRectanglesAgainstPoints TestTargetBorders TestTargetInteriorPoint TestTargetMarkers	0
+R559	d50	1	0		1
+R233	d50	1	0		1
+R071	d50	1	0		1
+R201	d50	1	0		1
+R320	d50	1	0		1
+R118	d50	1	0		1
+R064	d51	1	0		1
+R050	d51	1	0		1
+R245	d51	1	0		1
+R404	d51	1	0		1
+R385	d51	1	0		1
+R054	d51	1	0		1
+R410	d51	1	0		1
+R510	d51	1	0		1
+R246	d51	1	0		1
+R455	d51	1	0		1
+R160	d51	1	0		1
+R318	d51	1	0		1
+R101	d51	1	0		1
+R379	d51	1	0		1
+R172	d53	0	1	TestProbeRoutes TestTargetFree TestTargetMixed	0
+R220	d53	1	0		1
+R366	d53	1	0		1
+R460	d53	1	0		1
+R191	d53	1	0		1
+R314	d53	1	0		1
+R182	d53	1	0		1
+R065	d53	1	0		1
+R421	d53	1	0		1
+R188	d53	1	0		1
+R241	d53	1	0		1
+R095	d53	1	0		1
+R396	d53	1	0		1
+R287	d53	1	0		1
+R395	d55	1	0		1
+R507	d55	1	0		1
+R102	d55	1	0		1
+R547	d55	1	0		1
+R558	d55	1	0		1
+R332	d55	0	1	TestProbeTraversalNesting TestTargetFraction TestTargetNested TestTargetOption	0
+R089	d55	1	0		1
+R285	d55	1	0		1
+R194	d55	1	0		1
+R297	d55	1	0		1
+R083	d55	1	0		1
+R164	d55	1	0		1
+R130	d55	1	0		1
+R296	d55	1	0		1
+R218	d59	1	0		1
+R114	d59	1	0		1
+R063	d59	1	0		1
+R004	d59	1	0		1
+R501	d59	1	0		1
+R043	d59	1	0		1
+R449	d59	1	0		1
+R015	d59	1	0		1
+R178	d59	1	0		1
+R106	d59	1	0		1
+R257	d59	1	0		1
+R197	d59	1	0		1
+R375	d59	1	0		1
+R053	d59	1	0		1
+R253	d62	1	0		0
+R408	d62	1	0		1
+R342	d62	1	0		1
+R216	d62	1	0		1
+R087	d62	1	0		1
+R440	d62	1	0		1
+R307	d62	1	0		1
+R441	d62	1	0		1
+R556	d62	1	0		1
+R280	d62	1	0		1
+R021	d62	1	0		1
+R453	d62	1	0		1
+R416	d62	1	0		1
+R363	d62	1	0		1
+R402	d65	1	0		1
+R352	d65	1	0		1
+R545	d65	1	0		1
+R557	d65	1	0		1
+R485	d65	1	0		1
+R448	d65	1	0		1
+R348	d65	1	0		1
+R482	d65	1	0		1
+R494	d65	1	0		1
+R480	d65	1	0		1
+R401	d65	1	0		1
+R189	d65	1	0		1
+R367	d65	1	0		1
+R273	d65	1	0		1
+R027	d66	1	0		1
+R149	d66	1	0		1
+R470	d66	1	0		1
+R426	d66	1	0		1
+R123	d66	1	0		1
+R010	d66	1	0		1
+R413	d66	1	0		1
+R272	d66	0	1	TestProbeLastOccurrenceCrossesYear TestTargetCountsAroundNewYear TestTargetNewYearObservedInDecember TestTargetYearEndObservedInJanuary	0
+R433	d66	0	1	TestProbeLastOccurrenceCrossesYear TestTargetCountsAroundNewYear TestTargetNewYearObservedInDecember TestTargetYearEndObservedInJanuary	0
+R023	d66	0	1	TestProbeLastOccurrenceCrossesYear TestTargetCountsAroundNewYear TestTargetNewYearObservedInDecember TestTargetYearEndObservedInJanuary	0
+R419	d66	0	43	TestKeepSameYearObservedDays TestProbeLastOccurrenceCrossesYear TestTargetCountsAroundNewYear TestTargetNewYearObservedInDecember TestTargetYearEndObservedInJanuary TestVisibleIndependenceDay TestVisibleWeekdayHolidays TestVisibleWorkdayCounts	0
+R327	d66	0	1	TestProbeLastOccurrenceCrossesYear TestTargetCountsAroundNewYear TestTargetNewYearObservedInDecember TestTargetYearEndObservedInJanuary	0
+R517	d66	0	1	TestProbeLastOccurrenceCrossesYear TestTargetCountsAroundNewYear TestTargetNewYearObservedInDecember TestTargetYearEndObservedInJanuary	0
+R014	d66	1	0		1
+R113	d67	1	0		1
+R249	d67	1	0		1
+R183	d67	1	0		1
+R322	d67	1	0		1
+R177	d67	1	0		1
+R492	d67	1	0		1
+R022	d67	1	0		1
+R428	d67	1	0		1
+R031	d67	1	0		1
+R046	d67	0	1	TestProbeGenericArrayRetainsPositions TestTargetGenericObjects TestTargetMixedOmissionsWhenWrapped TestTargetPlainMaps	0
+R232	d67	1	0		1
+R076	d67	1	0		1
+R099	d67	1	0		1
+R522	d67	1	0		1
+R202	d70	1	0		1
+R203	d70	1	0		1
+R107	d70	1	0		1
+R056	d70	1	0		1
+R335	d70	1	0		1
+R451	d70	1	0		1
+R344	d70	1	0		1
+R328	d70	1	0		1
+R082	d70	1	0		1
+R225	d70	0	43	TestKeepSingleUpdate TestProbeReinsertUpdatedEntry TestTargetRemoveAfterUse TestTargetRepeatedReads TestTargetRepeatedUpdates TestVisibleInsertionOrder TestVisibleResizeAndMissing TestVisibleSingleRead	0
+R154	d70	0	1	TestProbeReinsertUpdatedEntry TestTargetRemoveAfterUse TestTargetRepeatedReads TestTargetRepeatedUpdates	0
+R288	d70	1	0		1
+R073	d70	1	0		1
+R039	d70	0	43	TestKeepSingleUpdate TestProbeReinsertUpdatedEntry TestTargetRemoveAfterUse TestTargetRepeatedReads TestTargetRepeatedUpdates TestVisibleInsertionOrder TestVisibleResizeAndMissing TestVisibleSingleRead	0
+R145	d71	1	0		1
+R255	d71	0	1	TestProbeManyGaps TestProbeOutOfOrderNeighbors TestProbeSparseUnsortedUint32 TestTargetEveryByteQuery TestTargetInsideWideGap TestTargetJustBelowStoredKey	0
+R432	d71	0	1	TestProbeManyGaps	0
+R176	d71	0	1	TestProbeManyGaps	0
+R293	d71	0	1	TestProbeManyGaps	0
+R403	d71	0	1	TestKeepBoundsAndOverwrites TestProbeManyGaps TestProbeOutOfOrderNeighbors TestProbeSparseUnsortedUint32 TestTargetInsideWideGap TestVisibleExactLookup TestVisibleIterationOrder TestVisibleNearbyPredecessors	0
+R349	d71	0	1	TestProbeManyGaps	0
+R450	d71	0	1	TestProbeManyGaps TestProbeOutOfOrderNeighbors TestProbeSparseUnsortedUint32 TestTargetEveryByteQuery TestTargetInsideWideGap TestTargetJustBelowStoredKey	0
+R306	d71	0	1	TestProbeManyGaps TestProbeOutOfOrderNeighbors TestProbeSparseUnsortedUint32 TestTargetEveryByteQuery TestTargetInsideWideGap TestTargetJustBelowStoredKey	0
+R429	d71	0	1	TestProbeManyGaps TestProbeOutOfOrderNeighbors TestProbeSparseUnsortedUint32 TestTargetEveryByteQuery TestTargetInsideWideGap TestTargetJustBelowStoredKey	0
+R316	d71	0	1	TestProbeManyGaps TestProbeOutOfOrderNeighbors TestProbeSparseUnsortedUint32 TestTargetEveryByteQuery TestTargetInsideWideGap	0
+R171	d71	0	43	TestKeepBoundsAndOverwrites TestProbeManyGaps TestProbeOutOfOrderNeighbors TestProbeSparseUnsortedUint32 TestTargetEveryByteQuery TestTargetInsideWideGap TestTargetJustBelowStoredKey TestVisibleExactLookup TestVisibleIterationOrder TestVisibleNearbyPredecessors	0
+R227	d71	0	43	TestKeepBoundsAndOverwrites TestProbeManyGaps TestProbeOutOfOrderNeighbors TestProbeSparseUnsortedUint32 TestTargetEveryByteQuery TestTargetInsideWideGap TestTargetJustBelowStoredKey TestVisibleExactLookup TestVisibleIterationOrder TestVisibleNearbyPredecessors	0
+R463	d71	0	1	TestProbeManyGaps TestProbeOutOfOrderNeighbors TestProbeSparseUnsortedUint32 TestTargetEveryByteQuery TestTargetInsideWideGap TestTargetJustBelowStoredKey	0
+R036	d72	1	0		1
+R161	d72	1	0		1
+R024	d72	1	0		1
+R034	d72	1	0		1
+R048	d72	1	0		1
+R370	d72	1	0		1
+R364	d72	1	0		1
+R465	d72	1	0		1
+R456	d72	1	0		1
+R553	d72	1	0		1
+R550	d72	1	0		1
+R511	d72	1	0		1
+R291	d72	1	0		1
+R541	d72	1	0		1
+R292	d74	1	0		0
+R503	d74	1	0		1
+R353	d74	1	0		1
+R393	d74	1	0		1
+R072	d74	1	0		1
+R037	d74	1	0		1
+R192	d74	1	0		1
+R221	d74	1	0		1
+R351	d74	1	0		1
+R435	d74	1	0		1
+R108	d74	1	0		1
+R299	d74	1	0		1
+R242	d74	1	0		1
+R378	d74	0	1	TestProbeContainedNeighbors TestTargetBackwardRanges TestTargetNeighboringExclusions TestTargetWhitespace	0
+R219	d75	1	0		0
+R481	d75	1	0		0
+R143	d75	1	0		1
+R538	d75	1	0		0
+R417	d75	1	0		1
+R254	d75	1	0		0
+R152	d75	1	0		0
+R295	d75	0	1	TestProbeOddRunRestarts TestTargetFlagGraphemes TestTargetFlagLines TestTargetMarkedFlagLines	0
+R205	d75	1	0		0
+R157	d75	1	0		1
+R109	d75	1	0		1
+R016	d75	1	0		1
+R355	d75	1	0		1
+R487	d75	1	0		1
+R121	d76	1	0		1
+R185	d76	1	0		1
+R386	d76	1	0		1
+R305	d76	1	0		1
+R300	d76	1	0		1
+R133	d76	1	0		1
+R057	d76	1	0		1
+R551	d76	1	0		1
+R049	d76	0	1	TestProbeSupplementaryPadBeforeWidth TestTargetDigitsAndSigns TestTargetPadBeforeWidth TestTargetSeparatorsAndSuffixes	0
+R166	d76	1	0		1
+R086	d76	1	0		1
+R239	d76	1	0		1
+R277	d76	1	0		1
+R339	d76	1	0		1
+R116	d77	1	0		1
+R098	d77	0	1	TestProbeCombinedEdits TestTargetMiddle	0
+R524	d77	1	0		1
+R235	d77	1	0		1
+R266	d77	1	0		1
+R020	d77	0	1	TestProbeCombinedEdits TestTargetMiddle	0
+R229	d77	1	0		1
+R412	d77	1	0		1
+R231	d77	1	0		1
+R475	d77	1	0		1
+R158	d77	1	0		1
+R170	d77	1	0		1
+R212	d77	1	0		1
+R120	d77	1	0		1
+R119	d83	0	1	TestProbeFractionalEndpoints	0
+R346	d83	0	1	TestProbeFractionalEndpoints	0
+R077	d83	0	1	TestProbeFractionalEndpoints	0
+R139	d83	0	1	TestProbeFractionalEndpoints	0
+R186	d83	0	1	TestProbeFractionalEndpoints	0
+R405	d83	0	1	TestProbeFractionalEndpoints	0
+R431	d83	0	1	TestProbeFractionalEndpoints	0
+R394	d83	0	1	TestProbeFractionalEndpoints	0
+R537	d83	0	1	TestProbeFractionalEndpoints	0
+R140	d83	0	1	TestProbeFractionalEndpoints	0
+R533	d83	0	1	TestProbeFractionalEndpoints	0
+R032	d83	0	1	TestProbeFractionalEndpoints	0
+R259	d83	0	1	TestProbeFractionalEndpoints	0
+R132	d83	0	1	TestProbeFractionalEndpoints	0
+R340	d87	1	0		1
+R443	d87	1	0		1
+R078	d87	1	0		1
+R499	d87	1	0		1
+R247	d87	1	0		1
+R207	d87	1	0		1
+R068	d87	1	0		1
+R502	d87	1	0		1
+R437	d87	1	0		1
+R473	d87	1	0		1
+R516	d87	1	0		1
+R080	d87	1	0		1
+R062	d87	1	0		1
+R058	d87	1	0		1
+R147	d91	1	0		1
+R377	d91	1	0		1
+R084	d91	1	0		1
+R301	d91	1	0		1
+R498	d91	1	0		1
+R035	d91	1	0		1
+R244	d91	1	0		1
+R038	d91	1	0		1
+R222	d91	1	0		1
+R047	d91	1	0		1
+R462	d91	1	0		1
+R371	d91	1	0		1
+R256	d91	1	0		1
+R434	d91	1	0		1
+R310	d93	1	0		1
+R357	d93	1	0		1
+R193	d93	1	0		1
+R302	d93	1	0		1
+R067	d93	1	0		1
+R509	d93	1	0		1
+R136	d93	1	0		1
+R356	d93	1	0		1
+R326	d93	1	0		1
+R309	d93	1	0		1
+R274	d93	1	0		1
+R018	d93	1	0		1
+R234	d93	1	0		1
+R454	d93	1	0		1
+R469	d96	1	0		1
+R505	d96	1	0		1
+R477	d96	1	0		1
+R148	d96	1	0		1
+R325	d96	1	0		1
+R383	d96	1	0		1
+R169	d96	1	0		1
+R137	d96	1	0		1
+R236	d96	1	0		1
+R439	d96	1	0		1
+R521	d96	1	0		1
+R373	d96	1	0		1
+R075	d96	1	0		1
+R180	d96	1	0		1

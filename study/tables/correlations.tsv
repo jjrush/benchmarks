@@ -1,0 +1,61 @@
+lane	contrast	feature	metric	n	excluded	tied_groups_x	tied_items_x	tied_groups_y	tied_items_y	rho	undefined	scope
+Glimmer	D-C	go_sources	timely	40	0	7	19	2	39	-0.11023672724217386		registered
+Glimmer	D-C	go_sources	verified	40	0	7	19	3	40	-0.1930433239000018		registered
+Glimmer	D-C	go_sources	seconds	40	0	7	19	0	0	-0.04517495482197416		registered
+Glimmer	D-C	go_sources	input_tokens	40	0	7	19	0	0	0.08490261779431317		registered
+Glimmer	D-C	go_sources	elapsed_s	40	0	7	19	0	0	-0.04517495482197416		extra stage sensitivity
+Glimmer	D-C	packages	timely	40	0	9	33	2	39	-0.0023761268344293213		registered
+Glimmer	D-C	packages	verified	40	0	9	33	3	40	0.01949650837810473		registered
+Glimmer	D-C	packages	seconds	40	0	9	33	0	0	-0.12181174085484488		registered
+Glimmer	D-C	packages	input_tokens	40	0	9	33	0	0	0.01471931183063966		registered
+Glimmer	D-C	packages	elapsed_s	40	0	9	33	0	0	-0.12181174085484488		extra stage sensitivity
+Glimmer	D-C	first_page_bytes	timely	40	0	0	0	2	39	-0.1259250525667245		registered
+Glimmer	D-C	first_page_bytes	verified	40	0	0	0	3	40	-0.18735578387543844		registered
+Glimmer	D-C	first_page_bytes	seconds	40	0	0	0	0	0	-0.07804878048780488		registered
+Glimmer	D-C	first_page_bytes	input_tokens	40	0	0	0	0	0	0.06210131332082552		registered
+Glimmer	D-C	first_page_bytes	elapsed_s	40	0	0	0	0	0	-0.07804878048780488		extra stage sensitivity
+Glimmer	G-F	go_sources	timely	40	0	7	19	2	39	-0.05640701412413215		registered
+Glimmer	G-F	go_sources	verified	40	0	7	19	3	40	0.0574846369109881		registered
+Glimmer	G-F	go_sources	seconds	40	0	7	19	0	0	0.19441196773697816		registered
+Glimmer	G-F	go_sources	input_tokens	39	1	7	18	0	0	0.38443635188100106		registered
+Glimmer	G-F	go_sources	elapsed_s	40	0	7	19	0	0	0.2038977690613428		extra stage sensitivity
+Glimmer	G-F	packages	timely	40	0	9	33	2	39	-0.11252140139339559		registered
+Glimmer	G-F	packages	verified	40	0	9	33	3	40	0.08308703120154531		registered
+Glimmer	G-F	packages	seconds	40	0	9	33	0	0	0.1967292638902801		registered
+Glimmer	G-F	packages	input_tokens	39	1	9	32	0	0	0.2762101551884429		registered
+Glimmer	G-F	packages	elapsed_s	40	0	9	33	0	0	0.2050324654357691		extra stage sensitivity
+Glimmer	G-F	first_page_bytes	timely	40	0	0	0	2	39	0.017127612924736177		registered
+Glimmer	G-F	first_page_bytes	verified	40	0	0	0	3	40	0.10715548604535029		registered
+Glimmer	G-F	first_page_bytes	seconds	40	0	0	0	0	0	0.1971857410881801		registered
+Glimmer	G-F	first_page_bytes	input_tokens	39	1	0	0	0	0	0.3838056680161943		registered
+Glimmer	G-F	first_page_bytes	elapsed_s	40	0	0	0	0	0	0.2099437148217636		extra stage sensitivity
+Qwen 4	D-C	go_sources	timely	40	0	7	19	3	40	0.13498864547324596		registered
+Qwen 4	D-C	go_sources	verified	40	0	7	19	3	40	-0.006916832422467897		registered
+Qwen 4	D-C	go_sources	seconds	40	0	7	19	1	2	-0.39644995594825877		registered
+Qwen 4	D-C	go_sources	input_tokens	32	8	6	14	0	0	-0.23504601399981598		registered
+Qwen 4	D-C	go_sources	elapsed_s	40	0	7	19	0	0	-0.3993428438732518		extra stage sensitivity
+Qwen 4	D-C	packages	timely	40	0	9	33	3	40	0.13283271713413675		registered
+Qwen 4	D-C	packages	verified	40	0	9	33	3	40	-0.07712774285284156		registered
+Qwen 4	D-C	packages	seconds	40	0	9	33	1	2	-0.27387696546940726		registered
+Qwen 4	D-C	packages	input_tokens	32	8	8	26	0	0	-0.12560187931294894		registered
+Qwen 4	D-C	packages	elapsed_s	40	0	9	33	0	0	-0.27551532400940903		extra stage sensitivity
+Qwen 4	D-C	first_page_bytes	timely	40	0	0	0	3	40	0.1116374725072335		registered
+Qwen 4	D-C	first_page_bytes	verified	40	0	0	0	3	40	-0.0021095318868172798		registered
+Qwen 4	D-C	first_page_bytes	seconds	40	0	0	0	1	2	-0.33744547154717364		registered
+Qwen 4	D-C	first_page_bytes	input_tokens	32	8	0	0	0	0	-0.18695014662756598		registered
+Qwen 4	D-C	first_page_bytes	elapsed_s	40	0	0	0	0	0	-0.34015009380863037		extra stage sensitivity
+Qwen 4	G-F	go_sources	timely	40	0	7	19	2	39	0.13625797702330877		registered
+Qwen 4	G-F	go_sources	verified	40	0	7	19	3	40	0.009479086345926332		registered
+Qwen 4	G-F	go_sources	seconds	40	0	7	19	0	0	0.19131264651218577		registered
+Qwen 4	G-F	go_sources	input_tokens	33	7	6	14	0	0	0.04048178686723482		registered
+Qwen 4	G-F	go_sources	elapsed_s	40	0	7	19	0	0	0.1968538571868146		extra stage sensitivity
+Qwen 4	G-F	packages	timely	40	0	9	33	2	39	-0.04612334725806133		registered
+Qwen 4	G-F	packages	verified	40	0	9	33	3	40	0.04700981087362837		registered
+Qwen 4	G-F	packages	seconds	40	0	9	33	0	0	0.2691935682872753		registered
+Qwen 4	G-F	packages	input_tokens	33	7	8	27	0	0	0.257978524864573		registered
+Qwen 4	G-F	packages	elapsed_s	40	0	9	33	0	0	0.2718354960517491		extra stage sensitivity
+Qwen 4	G-F	first_page_bytes	timely	40	0	0	0	2	39	0.1363433278704677		registered
+Qwen 4	G-F	first_page_bytes	verified	40	0	0	0	3	40	0.00394042456093066		registered
+Qwen 4	G-F	first_page_bytes	seconds	40	0	0	0	0	0	0.21069418386491556		registered
+Qwen 4	G-F	first_page_bytes	input_tokens	33	7	0	0	0	0	0.053475935828877004		registered
+Qwen 4	G-F	first_page_bytes	elapsed_s	40	0	0	0	0	0	0.2121951219512195		extra stage sensitivity

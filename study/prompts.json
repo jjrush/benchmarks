@@ -1,0 +1,27 @@
+{
+  "A": [],
+  "B": [
+    "Call tools by their exact listed names. The shell tool is bash and needs purpose and command."
+  ],
+  "C": [
+    "Call tools by their exact listed names. The shell tool is bash and needs purpose and command.",
+    "First use read on go.mod for orientation."
+  ],
+  "D": [
+    "Call tools by their exact listed names. The shell tool is bash and needs purpose and command.",
+    "First run repomap with bash to generate the project's file map. Check the current source before editing."
+  ],
+  "E": [
+    "Call tools by their exact listed names. The shell tool is bash and needs purpose and command.",
+    "First run exactly repomap with bash. Then use read on /tmp/FILESYSTEM.md before doing anything else. Check the current source before editing."
+  ],
+  "F": [
+    "Call tools by their exact listed names. The shell tool is bash and needs purpose and command.",
+    "Use Probe to search this project before editing. Choose the query yourself."
+  ],
+  "G": [
+    "Call tools by their exact listed names. The shell tool is bash and needs purpose and command.",
+    "First run repomap with bash to generate the project's file map. Check the current source before editing.",
+    "Use Probe to search this project before editing. Choose the query yourself."
+  ]
+}

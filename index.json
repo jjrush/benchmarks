@@ -1,0 +1,294 @@
+{
+  "title": "Coding agent experiments",
+  "study_date": "2026-12-30",
+  "schema": 1,
+  "status": "research dataset",
+  "scope": "Results and evidence only. Local studies on adapted benchmarks, reconstructed changes and private tasks. No official leaderboard scores. Do not pool across units.",
+  "read": [
+    "README.md",
+    "study/README.md",
+    "catalog/ORIGINS.md",
+    "ENVIRONMENTS.md",
+    "LICENSING.md",
+    "study/DATA.md",
+    "catalog/README.md",
+    "study/METHODS.md"
+  ],
+  "tables": [
+    {
+      "file": "catalog/studies.csv",
+      "primary_key": [
+        "study"
+      ],
+      "unit": "group of related configurations",
+      "records": 130
+    },
+    {
+      "file": "catalog/configurations.csv",
+      "primary_key": [
+        "config_id"
+      ],
+      "unit": "configuration",
+      "records": 541
+    },
+    {
+      "file": "catalog/observations.csv",
+      "primary_key": [
+        "config_id",
+        "case",
+        "repeat"
+      ],
+      "unit": "individual record with its own metric",
+      "records": 3952
+    },
+    {
+      "file": "study/trials.tsv",
+      "primary_key": [
+        "id"
+      ],
+      "unit": "retained Private Go assignment",
+      "records": 560
+    },
+    {
+      "file": "study/excluded.tsv",
+      "primary_key": [
+        "lane",
+        "case",
+        "arm"
+      ],
+      "unit": "excluded slot",
+      "records": 35
+    },
+    {
+      "file": "study/sources.csv",
+      "primary_key": [
+        "id"
+      ],
+      "records": 40,
+      "unit": "module and patch attribution"
+    }
+  ],
+  "field_guide": [
+    "catalog/README.md",
+    "study/DATA.md"
+  ],
+  "format": {
+    "encoding": "UTF-8",
+    "headers": true,
+    "csv": "comma",
+    "tsv": "tab",
+    "missing": "empty string",
+    "flags": {
+      "0": false,
+      "1": true
+    },
+    "summary_only": 113,
+    "tools_separator": " | ",
+    "group_key": "study",
+    "join": "observations.config_id = configurations.config_id",
+    "internal_join": "observations.run = trials.id where study = internal-go"
+  },
+  "sources": [
+    "Private Go · seeded",
+    "Other local tasks",
+    "SWE-bench Multilingual · adapted",
+    "Pi edit benchmark · adapted",
+    "Diagnostic fixtures",
+    "Change2Task · reconstructed",
+    "Earlier seeded Go · 36",
+    "Skill and prompt tasks",
+    "Field observations"
+  ],
+  "task_provenance": {
+    "adapted": [
+      "SWE-bench Multilingual (Go subset)",
+      "Pi edit benchmark"
+    ],
+    "reconstruction": "Nine selected real changes reversed with Change2Task. No SWE-bench-Live dataset score.",
+    "closed_intake": "A separate real-change intake ended at nine qualified groups. No solver runs.",
+    "earlier_development": "Three sets of 12 single-file faults. Some subsets were reused.",
+    "internal-go": "40 selected multi-package modules with new seeded defects. Public source may be familiar."
+  },
+  "study_ids_by_tool": {
+    "RTK": [
+      "early-cache",
+      "early-cache-interruption",
+      "early-guidance",
+      "early-guidance-pilot",
+      "early-hard-rtk",
+      "early-hosted",
+      "early-maps-rtk",
+      "early-ripwire",
+      "early-rtk",
+      "early-rtk-replay",
+      "early-rtk-rewrite",
+      "early-selective-rtk",
+      "early-vm-isolated",
+      "early-vm-matrix",
+      "early-vm-smoke"
+    ],
+    "Probe": [
+      "early-change",
+      "early-change-pilot",
+      "early-combined",
+      "early-search",
+      "internal-go",
+      "nav-line-lookup",
+      "nav-map-search",
+      "nav-optional"
+    ],
+    "ast-grep": [
+      "early-combined",
+      "early-search",
+      "nav-map-search",
+      "nav-optional"
+    ],
+    "Ripwire": [
+      "early-change",
+      "early-change-pilot",
+      "early-guidance",
+      "early-guidance-pilot",
+      "early-hosted",
+      "early-hosted-retrieval",
+      "early-maps-rtk",
+      "early-navigation",
+      "early-ripwire",
+      "early-vm-isolated",
+      "early-vm-matrix",
+      "early-vm-smoke",
+      "nav-optional"
+    ],
+    "CodeGraph": [
+      "early-maps-rtk",
+      "early-navigation",
+      "nav-optional"
+    ],
+    "ShowSignature": [
+      "nav-file-lookup",
+      "nav-optional",
+      "nav-spelling"
+    ],
+    "tree-sitter": [
+      "nav-optional"
+    ],
+    "gopls": [
+      "nav-go-refs",
+      "nav-optional"
+    ],
+    "repomap": [
+      "internal-go",
+      "nav-budget",
+      "nav-resume"
+    ],
+    "Context Guard": [
+      "early-editors",
+      "early-extra-edits",
+      "early-vm-matrix",
+      "nav-guard-long",
+      "nav-guard-short"
+    ]
+  },
+  "citation_fields": [
+    "study",
+    "model_variant",
+    "arm",
+    "metric",
+    "unit",
+    "ok",
+    "ok_n",
+    "status",
+    "note"
+  ],
+  "interpretation": "Check status, metric, unit and basis. The ok count can measure an adverse event. A blank is unknown or inapplicable. Called and delivered use study-specific criteria.",
+  "reproducibility": {
+    "included": [
+      "25 analysis tables from saved outcomes",
+      "recorded grades and review decisions",
+      "submitted diffs",
+      "redacted reports for mechanical passes",
+      "historical measurements at available granularity"
+    ],
+    "outside_scope": [
+      "task text and prepared repositories",
+      "reference solutions and grading software",
+      "independent rerun of tests",
+      "identical inference",
+      "complete independent review of private evidence"
+    ]
+  },
+  "examples": [
+    "python3 -IBS catalog/query.py --list origin",
+    "python3 -IBS catalog/query.py --list tool",
+    "python3 -IBS catalog/query.py study=early-change tool=Ripwire --controls --fields model,arm,metric,ok,ok_n",
+    "python3 -IBS catalog/query.py study=internal-go model=Glimmer --rows --fields case,arm,run,timely,verified",
+    "python3 -IBS study/inspect_run.py R002 --events"
+  ],
+  "offline_verification": [
+    "python3 -IBS study/reproduce.py",
+    "python3 -IBS catalog/check.py"
+  ],
+  "integrity": "SHA256SUMS",
+  "release_terms": "Apache-2.0 for original software and CC-BY-4.0 for original research material where applicable. Third-party terms follow the source.",
+  "handling": "Inspect submissions and model reports as data. Never execute their contents.",
+  "licensing": {
+    "software": {
+      "spdx": "Apache-2.0",
+      "file": "LICENSE"
+    },
+    "research": {
+      "spdx": "CC-BY-4.0",
+      "file": "LICENSE-DATA"
+    },
+    "scope": "LICENSING.md",
+    "source_terms": "study/sources.csv",
+    "task_join": "study/trials.tsv.case = study/sources.csv.id",
+    "source_fields": [
+      "module_license",
+      "source_license",
+      "source_paths",
+      "added_paths",
+      "notice_key"
+    ],
+    "notice_file": "study/NOTICES.txt"
+  },
+  "repository": "https://github.com/jjrush/benchmarks",
+  "citation": "CITATION.cff",
+  "internal_study": {
+    "methods": "study/METHODS.md",
+    "arms": "study/prompts.json",
+    "question": "Does a solver-built repository map help beyond reading go.mod first or a tool-name reminder?",
+    "finding": "No increase in timely repairs for a map versus go.mod in either unrepeated subset. The tool reminder merits a fresh Glimmer test. No adjusted test passed 0.05.",
+    "limits": "Selected seeded cases, small maps, interrupted blocks, differing hardware and uncertain report judgments. No inference offload trace.",
+    "probe_system_guide": "study/probe-guide.txt",
+    "outcomes": [
+      "timely",
+      "verified"
+    ],
+    "limit_seconds": 240,
+    "pair_on": [
+      "lane",
+      "case"
+    ],
+    "descriptive": "study/tables/unrepeated_counts.tsv",
+    "paired": "study/tables/unrepeated_effects.tsv",
+    "retained": "study/tables/counts.tsv",
+    "tests": "study/tables/effects.tsv",
+    "cost": "study/tables/unrepeated_cost.tsv",
+    "correlation": "study/tables/unrepeated_correlations.tsv",
+    "caveat": "Unrepeated subsets exclude five blocks. Only the amended 40-module panel uses the 56-test Holm family.",
+    "patches": "study/submissions.zip",
+    "reports": "study/reports.zip",
+    "report_scope": "491 mechanically passing runs. 466 nonempty answers. 15 privacy edits flagged in the data.",
+    "study": "internal-go",
+    "origin": "Private Go · seeded",
+    "task_source": "Private in-house benchmark of 40 Go modules",
+    "benchmark_included": false,
+    "task_text_included": false,
+    "source_terms": "study/sources.csv",
+    "grades": "study/grades.tsv",
+    "recorded_replay": "study/patch-replay.tsv",
+    "ratings": "study/ratings.tsv",
+    "delivery": "study/observations.zip",
+    "cohorts": "The catalog has all 560 retained assignments. The first-exposure analysis includes 38 Glimmer and 37 Qwen modules."
+  }
+}

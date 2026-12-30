@@ -1,0 +1,36 @@
+tree	lane	index	case	arm	status	passed	stage_ms	seconds	timeout	requests	cost_source	interval	observed	input_tokens	reused	prefill	decoded	reused_seen	prefill_seen	decoded_seen
+1	Glimmer	218	d77	C	excluded	0	451	51.59	0	12	response	matched	12	85092	65888	19204	2959	65888	19204	2959
+1	Glimmer	219	d77	E	excluded	1	469	41.11	0	9	response	matched	9	56072	40960	15112	2104	40960	15112	2104
+1	Glimmer	220	d77	B	excluded	1	717	58.05	0	11	response	matched	11	82138	65376	16762	3547	65376	16762	3547
+1	Glimmer	221	d77	A	excluded	1	557	35.99	0	8	response	matched	8	53325	38912	14413	1839	38912	14413	1839
+1	Glimmer	222	d77	D	excluded	1	567	52.64	0	13	response	matched	13	114531	90112	24419	3322	90112	24419	3322
+1	Glimmer	223	d77	F	lost		835													
+1	Glimmer	224	d77	G	never started															
+1	Qwen 4	78	d77	G	excluded	1	629	147.54	0	16	response	unavailable	16	264504	253576	10928	19708	253576	10928	19708
+1	Qwen 4	79	d77	F	lost		689													
+1	Qwen 4	80	d77	D	never started															
+1	Qwen 4	81	d77	A	never started															
+1	Qwen 4	82	d77	B	never started															
+1	Qwen 4	83	d77	E	never started															
+1	Qwen 4	84	d77	C	never started															
+2	Glimmer	260	d87	G	excluded	1	790	31.94	0	8	response	matched	8	51125	37712	13413	1959	37712	13413	1959
+2	Glimmer	261	d87	F	excluded	1	841	46.68	0	10	response	matched	10	64913	49152	15761	2972	49152	15761	2972
+2	Glimmer	262	d87	D	excluded	1	559	34.35	0	11	response	matched	11	82825	65088	17737	2238	65088	17737	2238
+2	Glimmer	263	d87	A	excluded	1	538	33.44	0	9	response	matched	9	53233	36864	16369	2076	36864	16369	2076
+2	Glimmer	264	d87	B	excluded	1	533	35.29	0	10	response	matched	10	68813	49152	19661	2012	49152	19661	2012
+2	Glimmer	265	d87	E	excluded	1	548	35.29	0	13	response	matched	13	94768	78560	16208	2301	78560	16208	2301
+2	Glimmer	266	d87	C	lost		690													
+2	Qwen 4	92	d70	G	excluded	0	1453	240.82	1	9	response	unavailable	9	78128	66636	11492	12905	66636	11492	12905
+2	Qwen 4	93	d70	F	excluded	0	597	240.56	1	5	response	unavailable	5	26810	20701	6109	3708	20701	6109	3708
+2	Qwen 4	94	d70	D	lost		447													
+2	Qwen 4	95	d70	A	never started															
+2	Qwen 4	96	d70	B	never started															
+2	Qwen 4	97	d70	E	never started															
+2	Qwen 4	98	d70	C	never started															
+3	Qwen 4	106	d75	D	excluded	0	459	240.7	1	10	censored	unavailable	9					75981	20797	26406
+3	Qwen 4	107	d75	G	lost		578													
+3	Qwen 4	108	d75	B	never started															
+3	Qwen 4	109	d75	F	never started															
+3	Qwen 4	110	d75	C	never started															
+3	Qwen 4	111	d75	A	never started															
+3	Qwen 4	112	d75	E	never started															
